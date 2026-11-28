@@ -134,5 +134,5 @@ la réutilisation et la modification du code.
 
 ------------------------------------------------------------------------
 
-Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
+Développé avec AMOUR pour mettre en valeur les villes du Cameroun. 🇨
 MODIFIE PAR TOUTCHA DAMOU CARMELLE ET CHRISTIAN LOIC NTETA
